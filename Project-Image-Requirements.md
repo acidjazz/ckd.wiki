@@ -4,7 +4,7 @@
   * Images that are 50% across need to be of **558px** wide
   * Larger images that are 66% across need to be **724px** wide
   * Smaller images that are 33% across need to be **392px** wide
-  * Full images (100%) are *1216px** wide
+  * Full images (100%) are **1216px** wide
 * Height
   * Two images stacked to match a long image need to be **345px** wide
   * A single image that matches two stacked needs to be **750px** wide
