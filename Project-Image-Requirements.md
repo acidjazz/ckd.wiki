@@ -1,3 +1,7 @@
+### Homepage Thumbnails
+* Featured thumbnail should be 1200x682
+* Non-featured thumbnails below should be 346x292
+
 * The image file names should be ProjectName_**widith**x**height**_**orderNumber**.jpg
 * Please make the images type JPEG
 * Width 
