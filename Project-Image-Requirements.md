@@ -1,10 +1,11 @@
 ### Homepage Thumbnails
 * Featured thumbnail should be 1200x682 retina @ 2400x1364
 * Non-featured thumbnails below should be 344x290 retina @ 688x580
+* File names should Be CKD_344x290_**Number**.jpg
 
 ### Project Images
 
-* The image file names should be ProjectName_**widith**x**height**_**orderNumber**.jpg
+* The image file names should be CatherineKwongDesign_ProjectName_**widith**x**height**_**orderNumber**.jpg
 * Please make the images type JPEG
 * Width 
   * Images that are 50% across need to be of **558px** wide
