@@ -1,6 +1,6 @@
 ### Homepage Thumbnails
-* Featured thumbnail should be 1200x682
-* Non-featured thumbnails below should be 346x292
+* Featured thumbnail should be 1200x682 retina @ 2400x1364
+* Non-featured thumbnails below should be 344x290 retina @ 688x580
 
 ### Project Images
 
